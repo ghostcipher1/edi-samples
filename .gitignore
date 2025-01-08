@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Build / temp
+*.log
+*.tmp
+*.bak
+*.cache
+
+# SQL Server local artifacts
+*.bak
+*.trn
+*.ldf.tmp
+
+# Local environment
+.env
+.env.local
+*.local
+
+# Output directories
+out/
+dist/
+build/
