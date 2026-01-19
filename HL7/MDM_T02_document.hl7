@@ -1,0 +1,7 @@
+MSH|^~\&|EHR|CENTRAL|HIM|CENTRAL|20260119110000||MDM^T02^MDM_T02|MSG260119002|P|2.5.1|||AL|NE
+EVN|T02|20260119110000
+PID|1||MRN0012345^^^CENTRAL^MR||DOE^JANE^M^^MS||19850612|F||2106-3|456 MAPLE LN^^AUSTIN^TX^78704^USA
+PV1|1|O|CL^^^CENTRAL||||1234567890^JONES^MARY^^^DR
+TXA|1|CN^CONSULT NOTE|TX|20260119103000|1234567890^JONES^MARY^^^DR||20260119103000|20260119110000||1234567890^JONES^MARY^^^DR|DOC260119001||DOC260119001||AU|AV
+OBX|1|TX|CONSULT^CONSULTATION NOTE||Patient seen today for routine follow-up of hypertension and dyslipidemia. Blood pressure today 132/84 mmHg; pulse 78 regular. Patient reports good adherence to lisinopril 20mg daily. Recent lipid panel showed LDL 141 mg/dL.||||||F
+OBX|2|TX|CONSULT^CONSULTATION NOTE||Plan: Continue lisinopril 20mg daily. Initiate atorvastatin 20mg nightly. DASH diet education reinforced. Recommend 150 minutes of moderate aerobic activity per week. Recheck lipid panel in 12 weeks.||||||F
